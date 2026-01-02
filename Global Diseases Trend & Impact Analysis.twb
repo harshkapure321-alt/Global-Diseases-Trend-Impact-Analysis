@@ -1,0 +1,2094 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.1003.1601                               -->
+<workbook original-version='18.1' source-build='2025.2.4 (20252.25.1003.1601)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <CascadingFiltersHamburgerUI />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='disease_trend_data_2000_rows' inline='true' name='federated.1tfhcr80ip8i2c16z6vmx1rxdtjc' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='disease_trend_data_2000_rows' name='textscan.1u5vcqz1pduxa91e5vcht1m84s1d'>
+            <connection class='textscan' directory='C:/Users/Harsh/Downloads' filename='disease_trend_data_2000_rows.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1u5vcqz1pduxa91e5vcht1m84s1d' name='disease_trend_data_2000_rows.csv' table='[disease_trend_data_2000_rows#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='date' name='Date' ordinal='0' />
+            <column datatype='string' name='Country' ordinal='1' />
+            <column datatype='string' name='State' ordinal='2' />
+            <column datatype='string' name='Disease' ordinal='3' />
+            <column datatype='integer' name='Cases' ordinal='4' />
+            <column datatype='integer' name='Deaths' ordinal='5' />
+            <column datatype='integer' name='Recovered' ordinal='6' />
+            <column datatype='integer' name='Active_Cases' ordinal='7' />
+            <column datatype='integer' name='Hospitalized' ordinal='8' />
+            <column datatype='integer' name='Tests_Conducted' ordinal='9' />
+            <column datatype='real' name='Vaccination_Rate_%' ordinal='10' />
+            <column datatype='string' name='Age_Group' ordinal='11' />
+            <column datatype='string' name='Gender' ordinal='12' />
+            <column datatype='string' name='Transmission_Type' ordinal='13' />
+            <column datatype='string' name='Severity_Level' ordinal='14' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[disease_trend_data_2000_rows.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[Date]</local-name>
+            <parent-name>[disease_trend_data_2000_rows.csv]</parent-name>
+            <remote-alias>Date</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Country</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Country]</local-name>
+            <parent-name>[disease_trend_data_2000_rows.csv]</parent-name>
+            <remote-alias>Country</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>State</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[State]</local-name>
+            <parent-name>[disease_trend_data_2000_rows.csv]</parent-name>
+            <remote-alias>State</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Disease</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Disease]</local-name>
+            <parent-name>[disease_trend_data_2000_rows.csv]</parent-name>
+            <remote-alias>Disease</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Cases</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Cases]</local-name>
+            <parent-name>[disease_trend_data_2000_rows.csv]</parent-name>
+            <remote-alias>Cases</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Deaths</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Deaths]</local-name>
+            <parent-name>[disease_trend_data_2000_rows.csv]</parent-name>
+            <remote-alias>Deaths</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Recovered</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Recovered]</local-name>
+            <parent-name>[disease_trend_data_2000_rows.csv]</parent-name>
+            <remote-alias>Recovered</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Active_Cases</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Active_Cases]</local-name>
+            <parent-name>[disease_trend_data_2000_rows.csv]</parent-name>
+            <remote-alias>Active_Cases</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Hospitalized</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Hospitalized]</local-name>
+            <parent-name>[disease_trend_data_2000_rows.csv]</parent-name>
+            <remote-alias>Hospitalized</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Tests_Conducted</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Tests_Conducted]</local-name>
+            <parent-name>[disease_trend_data_2000_rows.csv]</parent-name>
+            <remote-alias>Tests_Conducted</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Vaccination_Rate_%</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Vaccination_Rate_%]</local-name>
+            <parent-name>[disease_trend_data_2000_rows.csv]</parent-name>
+            <remote-alias>Vaccination_Rate_%</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Age_Group</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Age_Group]</local-name>
+            <parent-name>[disease_trend_data_2000_rows.csv]</parent-name>
+            <remote-alias>Age_Group</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Gender</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Gender]</local-name>
+            <parent-name>[disease_trend_data_2000_rows.csv]</parent-name>
+            <remote-alias>Gender</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Transmission_Type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Transmission_Type]</local-name>
+            <parent-name>[disease_trend_data_2000_rows.csv]</parent-name>
+            <remote-alias>Transmission_Type</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Severity_Level</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Severity_Level]</local-name>
+            <parent-name>[disease_trend_data_2000_rows.csv]</parent-name>
+            <remote-alias>Severity_Level</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Active Cases' datatype='integer' name='[Active_Cases]' role='measure' type='quantitative' />
+      <column caption='Age Group' datatype='string' name='[Age_Group]' role='dimension' type='nominal' />
+      <column caption='Total Cases' datatype='integer' name='[Calculation_1686879554131869696]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([Cases])' />
+      </column>
+      <column caption='Total Deaths' datatype='integer' name='[Calculation_1686879554132619265]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([Deaths])' />
+      </column>
+      <column datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column datatype='string' name='[Disease]' role='dimension' type='nominal' />
+      <column caption='Fatality Rate' datatype='real' name='[Recovery Rate (copy)_1686879554133909507]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([Deaths])/SUM([Cases] )' />
+      </column>
+      <column caption='Severity Level' datatype='string' name='[Severity_Level]' role='dimension' type='nominal' />
+      <column datatype='string' name='[State]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='Tests Conducted' datatype='integer' name='[Tests_Conducted]' role='measure' type='quantitative' />
+      <column caption='Recovery Rate' datatype='real' name='[Total Cases (copy)_1686879554133143554]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([Recovered])/SUM([Cases] )' />
+      </column>
+      <column caption='Transmission Type' datatype='string' name='[Transmission_Type]' role='dimension' type='nominal' />
+      <column caption='Vaccination Rate %' datatype='real' name='[Vaccination_Rate_%]' role='measure' type='quantitative' />
+      <column caption='disease_trend_data_2000_rows.csv' datatype='table' name='[__tableau_internal_object_id__].[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]' role='measure' type='quantitative' />
+      <column-instance column='[Age_Group]' derivation='None' name='[none:Age_Group:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Disease]' derivation='None' name='[none:Disease:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Severity_Level]' derivation='None' name='[none:Severity_Level:nk]' pivot='key' type='nominal' />
+      <drill-paths>
+        <drill-path name='Country, State'>
+          <field>[Country]</field>
+          <field>[State]</field>
+        </drill-path>
+      </drill-paths>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/Harsh/AppData/Local/Temp/TableauTemp/#TableauTemp_17beu350nsckpo1e4t01303axkox.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/19/2025 07:56:52 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Date</remote-alias>
+              <ordinal>0</ordinal>
+              <family>disease_trend_data_2000_rows.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>2000</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Country</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Country]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Country</remote-alias>
+              <ordinal>1</ordinal>
+              <family>disease_trend_data_2000_rows.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>State</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[State]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>State</remote-alias>
+              <ordinal>2</ordinal>
+              <family>disease_trend_data_2000_rows.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Disease</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Disease]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Disease</remote-alias>
+              <ordinal>3</ordinal>
+              <family>disease_trend_data_2000_rows.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Cases</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Cases]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Cases</remote-alias>
+              <ordinal>4</ordinal>
+              <family>disease_trend_data_2000_rows.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1337</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Deaths</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Deaths]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Deaths</remote-alias>
+              <ordinal>5</ordinal>
+              <family>disease_trend_data_2000_rows.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>200</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Recovered</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Recovered]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Recovered</remote-alias>
+              <ordinal>6</ordinal>
+              <family>disease_trend_data_2000_rows.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1301</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Active_Cases</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Active_Cases]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Active_Cases</remote-alias>
+              <ordinal>7</ordinal>
+              <family>disease_trend_data_2000_rows.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1057</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Hospitalized</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Hospitalized]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Hospitalized</remote-alias>
+              <ordinal>8</ordinal>
+              <family>disease_trend_data_2000_rows.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>674</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Tests_Conducted</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Tests_Conducted]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Tests_Conducted</remote-alias>
+              <ordinal>9</ordinal>
+              <family>disease_trend_data_2000_rows.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1579</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Vaccination_Rate_%</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Vaccination_Rate_%]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Vaccination_Rate_%</remote-alias>
+              <ordinal>10</ordinal>
+              <family>disease_trend_data_2000_rows.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1402</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Age_Group</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Age_Group]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Age_Group</remote-alias>
+              <ordinal>11</ordinal>
+              <family>disease_trend_data_2000_rows.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Gender</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Gender]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Gender</remote-alias>
+              <ordinal>12</ordinal>
+              <family>disease_trend_data_2000_rows.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Transmission_Type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Transmission_Type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Transmission_Type</remote-alias>
+              <ordinal>13</ordinal>
+              <family>disease_trend_data_2000_rows.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Severity_Level</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Severity_Level]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Severity_Level</remote-alias>
+              <ordinal>14</ordinal>
+              <family>disease_trend_data_2000_rows.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout common-percentage='1' dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' user-set-layout-v2='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Severity_Level:nk]' type='palette'>
+            <map to='#43a047'>
+              <bucket>&quot;Low&quot;</bucket>
+            </map>
+            <map to='#6a1b9a'>
+              <bucket>&quot;Critical&quot;</bucket>
+            </map>
+            <map to='#c62828'>
+              <bucket>&quot;High&quot;</bucket>
+            </map>
+            <map to='#ef6c00'>
+              <bucket>&quot;Medium&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Disease:nk]' type='palette'>
+            <map to='#1976d2'>
+              <bucket>&quot;Influenza&quot;</bucket>
+            </map>
+            <map to='#388e3c'>
+              <bucket>&quot;Malaria&quot;</bucket>
+            </map>
+            <map to='#7b1fa2'>
+              <bucket>&quot;Tuberculosis&quot;</bucket>
+            </map>
+            <map to='#d32f2f'>
+              <bucket>&quot;COVID-19&quot;</bucket>
+            </map>
+            <map to='#ffa000'>
+              <bucket>&quot;Dengue&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Age_Group:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;0-18&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;60+&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;36-60&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;19-35&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='disease_trend_data_2000_rows.csv' id='disease_trend_data_2000_rows.csv_066DF23C4AC74C5797B26F13257900A5'>
+            <properties context=''>
+              <relation connection='textscan.1u5vcqz1pduxa91e5vcht1m84s1d' name='disease_trend_data_2000_rows.csv' table='[disease_trend_data_2000_rows#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='date' name='Date' ordinal='0' />
+                  <column datatype='string' name='Country' ordinal='1' />
+                  <column datatype='string' name='State' ordinal='2' />
+                  <column datatype='string' name='Disease' ordinal='3' />
+                  <column datatype='integer' name='Cases' ordinal='4' />
+                  <column datatype='integer' name='Deaths' ordinal='5' />
+                  <column datatype='integer' name='Recovered' ordinal='6' />
+                  <column datatype='integer' name='Active_Cases' ordinal='7' />
+                  <column datatype='integer' name='Hospitalized' ordinal='8' />
+                  <column datatype='integer' name='Tests_Conducted' ordinal='9' />
+                  <column datatype='real' name='Vaccination_Rate_%' ordinal='10' />
+                  <column datatype='string' name='Age_Group' ordinal='11' />
+                  <column datatype='string' name='Gender' ordinal='12' />
+                  <column datatype='string' name='Transmission_Type' ordinal='13' />
+                  <column datatype='string' name='Severity_Level' ordinal='14' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <actions>
+    <action caption='Highlight 1 (generated)' name='[Action1_35CE17EC3B3C4AEE9E431D1DB3DE76C7]'>
+      <activation auto-clear='true' type='on-select' />
+      <source type='sheet' worksheet='Cases by Age Group And Gender' />
+      <command command='tsc:brush'>
+        <param name='field-captions' value='Age Group' />
+        <param name='target' value='Cases by Age Group And Gender' />
+      </command>
+    </action>
+    <action caption='Highlight 2 (generated)' name='[Action2_E364A1F2225C4383A1F7643B2609583D]'>
+      <activation auto-clear='true' type='on-select' />
+      <source type='sheet' worksheet='Diseases Distribution' />
+      <command command='tsc:brush'>
+        <param name='field-captions' value='Disease' />
+        <param name='target' value='Diseases Distribution' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='Cases by Age Group And Gender'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#360571' fontname='Tableau Bold' fontsize='10'>CASES BY AGE GROUP AND GENDER</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='disease_trend_data_2000_rows' name='federated.1tfhcr80ip8i2c16z6vmx1rxdtjc' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1tfhcr80ip8i2c16z6vmx1rxdtjc'>
+            <column caption='Age Group' datatype='string' name='[Age_Group]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Cases]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Disease]' role='dimension' type='nominal' />
+            <column-instance column='[Age_Group]' derivation='None' name='[none:Age_Group:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Disease]' derivation='None' name='[none:Disease:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Cases]' derivation='Sum' name='[sum:Cases:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <manual-sort column='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Age_Group:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;0-18&quot;</bucket>
+              <bucket>&quot;19-35&quot;</bucket>
+              <bucket>&quot;36-60&quot;</bucket>
+              <bucket>&quot;60+&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <filter class='categorical' column='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Disease:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:Disease:nk]' member='&quot;COVID-19&quot;' />
+              <groupfilter function='member' level='[none:Disease:nk]' member='&quot;Dengue&quot;' />
+              <groupfilter function='member' level='[none:Disease:nk]' member='&quot;Influenza&quot;' />
+              <groupfilter function='member' level='[none:Disease:nk]' member='&quot;Malaria&quot;' />
+              <groupfilter function='member' level='[none:Disease:nk]' member='&quot;Tuberculosis&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Disease:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Age_Group:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[sum:Cases:qk]</rows>
+        <cols>[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Age_Group:nk]</cols>
+      </table>
+      <simple-id uuid='{1DEFBCA3-C412-402D-98B5-2A445835546E}' />
+    </worksheet>
+    <worksheet name='Diseases Case Over Time'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#360571' fontname='Tableau Bold' fontsize='10'>Diseases Cases Over Time</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='disease_trend_data_2000_rows' name='federated.1tfhcr80ip8i2c16z6vmx1rxdtjc' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1tfhcr80ip8i2c16z6vmx1rxdtjc'>
+            <column datatype='integer' name='[Cases]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[Deaths]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Disease]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Recovered]' role='measure' type='quantitative' />
+            <column datatype='string' name='[State]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[Date]' derivation='MY' name='[my:Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Country]' derivation='None' name='[none:Country:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Disease]' derivation='None' name='[none:Disease:nk]' pivot='key' type='nominal' />
+            <column-instance column='[State]' derivation='None' name='[none:State:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Cases]' derivation='Sum' name='[sum:Cases:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Deaths]' derivation='Sum' name='[sum:Deaths:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Recovered]' derivation='Sum' name='[sum:Recovered:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Country:nk]'>
+            <groupfilter function='union' user:ui-domain='cascading' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:Country:nk]' member='&quot;Brazil&quot;' />
+              <groupfilter function='member' level='[none:Country:nk]' member='&quot;Germany&quot;' />
+              <groupfilter function='member' level='[none:Country:nk]' member='&quot;India&quot;' />
+              <groupfilter function='member' level='[none:Country:nk]' member='&quot;UK&quot;' />
+              <groupfilter function='member' level='[none:Country:nk]' member='&quot;USA&quot;' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:State:nk]'>
+            <groupfilter function='union' user:ui-domain='cascading' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:State:nk]' member='&quot;State A&quot;' />
+              <groupfilter function='member' level='[none:State:nk]' member='&quot;State B&quot;' />
+              <groupfilter function='member' level='[none:State:nk]' member='&quot;State C&quot;' />
+              <groupfilter function='member' level='[none:State:nk]' member='&quot;State D&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Country:nk]</column>
+            <column>[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:State:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='header'>
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Disease:nk]' />
+              <tooltip column='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[sum:Cases:qk]' />
+              <tooltip column='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[sum:Deaths:qk]' />
+              <tooltip column='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[sum:Recovered:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[sum:Cases:qk]</rows>
+        <cols>[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[my:Date:ok]</cols>
+      </table>
+      <simple-id uuid='{B9CD592A-4A95-47C8-BC51-2D68D4BBF171}' />
+    </worksheet>
+    <worksheet name='Diseases Distribution'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#360571' fontname='Tableau Bold' fontsize='9'>DISEASES DISTRIBUTION</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='disease_trend_data_2000_rows' name='federated.1tfhcr80ip8i2c16z6vmx1rxdtjc' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1tfhcr80ip8i2c16z6vmx1rxdtjc'>
+            <column datatype='integer' name='[Cases]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Disease]' role='dimension' type='nominal' />
+            <column-instance column='[Disease]' derivation='None' name='[none:Disease:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Cases]' derivation='Sum' name='[sum:Cases:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Disease:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[sum:Cases:qk]' shelf='rows' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='worksheet'>
+            <format attr='font-size' value='9' />
+            <format attr='color' value='#220348' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Disease:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Disease:nk]</rows>
+        <cols>[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[sum:Cases:qk]</cols>
+      </table>
+      <simple-id uuid='{4C5FEDE9-8887-4D32-87AB-59147CDC8BFF}' />
+    </worksheet>
+    <worksheet name='Fatality Rate'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='disease_trend_data_2000_rows' name='federated.1tfhcr80ip8i2c16z6vmx1rxdtjc' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1tfhcr80ip8i2c16z6vmx1rxdtjc'>
+            <column datatype='integer' name='[Cases]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Deaths]' role='measure' type='quantitative' />
+            <column caption='Fatality Rate' datatype='real' name='[Recovery Rate (copy)_1686879554133909507]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([Deaths])/SUM([Cases] )' />
+            </column>
+            <column-instance column='[Recovery Rate (copy)_1686879554133909507]' derivation='User' name='[usr:Recovery Rate (copy)_1686879554133909507:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[usr:Recovery Rate (copy)_1686879554133909507:qk]' value='p0.00%' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#f39c12' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[usr:Recovery Rate (copy)_1686879554133909507:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#ffffff' fontname='Tableau Bold' fontsize='12'>FATALITY RATE</run>
+                <run>Æ&#10;</run>
+                <run bold='true' fontcolor='#ffffff' fontname='Tableau Bold' fontsize='12'><![CDATA[<[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[usr:Recovery Rate (copy)_1686879554133909507:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{A735EB68-EB1B-44EC-8192-6087B6A16FDA}' />
+    </worksheet>
+    <worksheet name='Hospitalization By Diseases'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#360571' fontname='Tableau Bold' fontsize='9'>HOSPITALIZATION BY DISEASES</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='disease_trend_data_2000_rows' name='federated.1tfhcr80ip8i2c16z6vmx1rxdtjc' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1tfhcr80ip8i2c16z6vmx1rxdtjc'>
+            <column datatype='string' name='[Disease]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Hospitalized]' role='measure' type='quantitative' />
+            <column caption='Severity Level' datatype='string' name='[Severity_Level]' role='dimension' type='nominal' />
+            <column-instance column='[Disease]' derivation='None' name='[none:Disease:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Severity_Level]' derivation='None' name='[none:Severity_Level:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Hospitalized]' derivation='Sum' name='[sum:Hospitalized:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Severity_Level:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Disease:nk]</rows>
+        <cols>[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[sum:Hospitalized:qk]</cols>
+      </table>
+      <simple-id uuid='{17C9B1E6-0CEA-475A-B815-83878CCCE5DC}' />
+    </worksheet>
+    <worksheet name='Recovery Rate '>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='disease_trend_data_2000_rows' name='federated.1tfhcr80ip8i2c16z6vmx1rxdtjc' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1tfhcr80ip8i2c16z6vmx1rxdtjc'>
+            <column datatype='integer' name='[Cases]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Recovered]' role='measure' type='quantitative' />
+            <column caption='Recovery Rate' datatype='real' name='[Total Cases (copy)_1686879554133143554]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([Recovered])/SUM([Cases] )' />
+            </column>
+            <column-instance column='[Total Cases (copy)_1686879554133143554]' derivation='User' name='[usr:Total Cases (copy)_1686879554133143554:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[usr:Total Cases (copy)_1686879554133143554:qk]' value='p0.00%' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#2ecc71' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[usr:Total Cases (copy)_1686879554133143554:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#ffffff' fontname='Tableau Bold' fontsize='12'>RECOVERY RATE</run>
+                <run>Æ&#10;</run>
+                <run bold='true' fontcolor='#ffffff' fontname='Tableau Bold' fontsize='12'><![CDATA[<[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[usr:Total Cases (copy)_1686879554133143554:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{B68041D9-6969-4066-AD64-07D733D08E1B}' />
+    </worksheet>
+    <worksheet name='Total Cases'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='disease_trend_data_2000_rows' name='federated.1tfhcr80ip8i2c16z6vmx1rxdtjc' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1tfhcr80ip8i2c16z6vmx1rxdtjc'>
+            <column caption='Total Cases' datatype='integer' name='[Calculation_1686879554131869696]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([Cases])' />
+            </column>
+            <column datatype='integer' name='[Cases]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1686879554131869696]' derivation='User' name='[usr:Calculation_1686879554131869696:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='background-color' value='#1f77b4' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-disallow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[usr:Calculation_1686879554131869696:qk]' />
+            </encodings>
+            <customized-tooltip show-buttons='false'>
+              <formatted-text>
+                <run fontcolor='#757575'>Total Cases:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[usr:Calculation_1686879554131869696:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#ffffff' fontname='Tableau Bold' fontsize='12'>TOTAL CASES</run>
+                <run>Æ&#10;</run>
+                <run bold='true' fontcolor='#ffffff' fontname='Tableau Bold' fontsize='12'><![CDATA[<[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[usr:Calculation_1686879554131869696:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+        <tooltip-style tooltip-mode='none' />
+      </table>
+      <simple-id uuid='{A44117D6-E04A-4EFA-997A-662B89635AEF}' />
+    </worksheet>
+    <worksheet name='Total Deaths'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='disease_trend_data_2000_rows' name='federated.1tfhcr80ip8i2c16z6vmx1rxdtjc' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1tfhcr80ip8i2c16z6vmx1rxdtjc'>
+            <column caption='Total Deaths' datatype='integer' name='[Calculation_1686879554132619265]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([Deaths])' />
+            </column>
+            <column datatype='integer' name='[Deaths]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1686879554132619265]' derivation='User' name='[usr:Calculation_1686879554132619265:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[usr:Calculation_1686879554132619265:qk]' value='' />
+            <format attr='color' value='#e74c3c' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#e74c3c' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[usr:Calculation_1686879554132619265:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#ffffff' fontname='Tableau Bold' fontsize='12'>TOTAL DEATHS</run>
+                <run>Æ&#10;</run>
+                <run bold='true' fontcolor='#ffffff' fontname='Tableau Bold' fontsize='12'><![CDATA[<[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[usr:Calculation_1686879554132619265:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{7EAA786B-A2EB-4BAF-9FCB-95FC3883E600}' />
+    </worksheet>
+    <worksheet name='Vaccination vs Active Cases'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#360571' fontname='Tableau Bold' fontsize='9'>VACCINATION vs ACTIVE CASES</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='disease_trend_data_2000_rows' name='federated.1tfhcr80ip8i2c16z6vmx1rxdtjc' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1tfhcr80ip8i2c16z6vmx1rxdtjc'>
+            <column caption='Active Cases' datatype='integer' name='[Active_Cases]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column datatype='string' name='[Disease]' role='dimension' type='nominal' />
+            <column caption='Vaccination Rate %' datatype='real' name='[Vaccination_Rate_%]' role='measure' type='quantitative' />
+            <column-instance column='[Country]' derivation='None' name='[none:Country:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Disease]' derivation='None' name='[none:Disease:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Active_Cases]' derivation='Sum' name='[sum:Active_Cases:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Vaccination_Rate_%]' derivation='Sum' name='[sum:Vaccination_Rate_%:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Disease:nk]' />
+              <lod column='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Country:nk]' />
+            </encodings>
+            <trendline enable-confidence-bands='false' enable-instant-analytics='true' enabled='true' exclude-color='false' exclude-intercept='false' fit='linear' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='1.9230387210845947' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[sum:Active_Cases:qk]</rows>
+        <cols>[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[sum:Vaccination_Rate_%:qk]</cols>
+      </table>
+      <simple-id uuid='{4B7AC055-9DA9-4E21-8802-F127574CBF2C}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='GLOBAL DISEASES TREND AND IMPACT ANALYSIS'>
+      <style />
+      <size maxheight='900' maxwidth='1300' minheight='900' minwidth='1300' sizing-mode='range' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98222' id='3' param='vert' type-v2='layout-flow' w='98770' x='615' y='889' />
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone forceUpdate='true' h='10349' id='5' type-v2='text' w='98000' x='667' y='499'>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#220348' fontname='Tableau Bold' fontsize='18'>Global Diseases Trend &amp; Impact Analysis</run>
+            <run fontalignment='1'>Æ&#10;</run>
+            <run bold='true' fontalignment='1' fontcolor='#220348' fontname='Tableau Bold' fontsize='10'>Country:All| State:All | Diseasis:All | Date:All | Severity:All</run>
+          </formatted-text>
+        </zone>
+        <zone h='20324' id='6' param='horz' type-v2='layout-flow' w='98833' x='500' y='9726' />
+        <zone h='20750' id='7' name='Total Cases' show-title='false' w='23417' x='583' y='10000' />
+        <zone h='20500' id='8' name='Total Deaths' show-title='false' w='23583' x='25167' y='10000' />
+        <zone h='20625' id='9' name='Recovery Rate ' show-title='false' w='22917' x='49833' y='9875' />
+        <zone h='20500' id='10' name='Fatality Rate' show-title='false' w='25417' x='73750' y='9750' />
+        <zone h='70200' id='11' param='horz' type-v2='layout-flow' w='98583' x='583' y='30549' />
+        <zone h='22625' id='12' name='Diseases Case Over Time' w='97167' x='1167' y='31125' />
+        <zone h='23625' id='13' name='Diseases Distribution' w='33333' x='1167' y='54250' />
+        <zone h='23250' id='14' name='Vaccination vs Active Cases' w='33417' x='35500' y='54625' />
+        <zone h='23250' id='15' name='Hospitalization By Diseases' w='28750' x='70167' y='54500' />
+        <zone h='16778' id='16' name='Cases by Age Group And Gender' w='98538' x='1000' y='79000' />
+        <zone h='3778' id='19' type-v2='text' w='48154' x='23846' y='96000'>
+          <formatted-text>
+            <run bold='true' fontcolor='#00007f' fontname='Tableau Bold' fontsize='10'>■ Influenza</run>
+            <run bold='true' fontname='Tableau Bold' fontsize='10'>Æ   </run>
+            <run bold='true' fontcolor='#bc3c22' fontname='Tableau Bold' fontsize='10'> ■ Covid-19</run>
+            <run bold='true' fontname='Tableau Bold' fontsize='10'>Æ  </run>
+            <run bold='true' fontcolor='#59a14f' fontname='Tableau Bold' fontsize='10'>  ■Malaria</run>
+            <run bold='true' fontcolor='#bdc527' fontname='Tableau Bold' fontsize='10'>   ■ Dengue</run>
+            <run bold='true' fontname='Tableau Bold' fontsize='10'>Æ   </run>
+            <run bold='true' fontcolor='#a8249b' fontname='Tableau Bold' fontsize='10'>■ Tuberculosis</run>
+            <run bold='true' fontname='Tableau Bold' fontsize='10'>Æ  </run>
+            <run bold='true' fontname='Tableau Bold' fontsize='12'>Æ </run>
+            <run bold='true' fontcolor='#4d050c' fontname='Tableau Bold' fontsize='12'> ■</run>
+            <run bold='true' fontcolor='#4d050c' fontname='Tableau Bold' fontsize='10'> High</run>
+            <run bold='true' fontname='Tableau Bold' fontsize='10'>Æ   </run>
+            <run bold='true' fontcolor='#8cd17d' fontname='Tableau Bold' fontsize='10'>■ Low  </run>
+            <run fontcolor='#8cd17d'>Æ    </run>
+          </formatted-text>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1950' minheight='1950' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='23' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98222' id='22' param='vert' type-v2='layout-flow' w='98770' x='615' y='889'>
+                <zone forceUpdate='true' h='10349' id='5' type-v2='text' w='98000' x='667' y='499'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#220348' fontname='Tableau Bold' fontsize='18'>Global Diseases Trend &amp; Impact Analysis</run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                    <run bold='true' fontalignment='1' fontcolor='#220348' fontname='Tableau Bold' fontsize='10'>Country:All| State:All | Diseasis:All | Date:All | Severity:All</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='184' h='20500' id='10' is-fixed='true' name='Fatality Rate' show-title='false' w='25417' x='73750' y='9750'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='186' h='20625' id='9' is-fixed='true' name='Recovery Rate ' show-title='false' w='22917' x='49833' y='9875'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='187' h='20750' id='7' is-fixed='true' name='Total Cases' show-title='false' w='23417' x='583' y='10000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='185' h='20500' id='8' is-fixed='true' name='Total Deaths' show-title='false' w='23583' x='25167' y='10000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='204' h='22625' id='12' is-fixed='true' name='Diseases Case Over Time' w='97167' x='1167' y='31125'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='213' h='23625' id='13' is-fixed='true' name='Diseases Distribution' w='33333' x='1167' y='54250'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='209' h='23250' id='15' is-fixed='true' name='Hospitalization By Diseases' w='28750' x='70167' y='54500'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='209' h='23250' id='14' is-fixed='true' name='Vaccination vs Active Cases' w='33417' x='35500' y='54625'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='151' h='16778' id='16' is-fixed='true' name='Cases by Age Group And Gender' w='98538' x='1000' y='79000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='3778' id='19' type-v2='text' w='48154' x='23846' y='96000'>
+                  <formatted-text>
+                    <run bold='true' fontcolor='#00007f' fontname='Tableau Bold' fontsize='10'>■ Influenza</run>
+                    <run bold='true' fontname='Tableau Bold' fontsize='10'>Æ   </run>
+                    <run bold='true' fontcolor='#bc3c22' fontname='Tableau Bold' fontsize='10'> ■ Covid-19</run>
+                    <run bold='true' fontname='Tableau Bold' fontsize='10'>Æ  </run>
+                    <run bold='true' fontcolor='#59a14f' fontname='Tableau Bold' fontsize='10'>  ■Malaria</run>
+                    <run bold='true' fontcolor='#bdc527' fontname='Tableau Bold' fontsize='10'>   ■ Dengue</run>
+                    <run bold='true' fontname='Tableau Bold' fontsize='10'>Æ   </run>
+                    <run bold='true' fontcolor='#a8249b' fontname='Tableau Bold' fontsize='10'>■ Tuberculosis</run>
+                    <run bold='true' fontname='Tableau Bold' fontsize='10'>Æ  </run>
+                    <run bold='true' fontname='Tableau Bold' fontsize='12'>Æ </run>
+                    <run bold='true' fontcolor='#4d050c' fontname='Tableau Bold' fontsize='12'> ■</run>
+                    <run bold='true' fontcolor='#4d050c' fontname='Tableau Bold' fontsize='10'> High</run>
+                    <run bold='true' fontname='Tableau Bold' fontsize='10'>Æ   </run>
+                    <run bold='true' fontcolor='#8cd17d' fontname='Tableau Bold' fontsize='10'>■ Low  </run>
+                    <run fontcolor='#8cd17d'>Æ    </run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{37845114-2075-49FF-8729-E005D827F1DC}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='dashboard' maximized='true' name='GLOBAL DISEASES TREND AND IMPACT ANALYSIS'>
+      <viewpoints>
+        <viewpoint name='Cases by Age Group And Gender'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Diseases Case Over Time'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Diseases Distribution'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Fatality Rate'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Hospitalization By Diseases'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Recovery Rate '>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Total Cases'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Total Deaths'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Vaccination vs Active Cases'>
+          <zoom type='entire-view' />
+          <highlight field='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Disease:nk]'>
+            <bucket-selection />
+          </highlight>
+        </viewpoint>
+      </viewpoints>
+      <active id='16' />
+      <simple-id uuid='{A6D22F38-20B4-463A-B685-FCE37F4CFF9F}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Cases by Age Group And Gender'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Age_Group:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Disease:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{9EE9341B-D845-4EE6-9B05-6C442D79BE6F}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Diseases Case Over Time'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='2' param='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Disease:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Country:nk]</field>
+            <field>[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Disease:nk]</field>
+            <field>[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:State:nk]</field>
+            <field>[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[yr:Date:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{EEA5BE27-33D8-4778-890E-B6CC272A9645}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Diseases Distribution'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Disease:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Severity_Level:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{A779E558-F8AE-4371-89E0-2253E00A15A6}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Fatality Rate'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{3F751A0F-0B83-49C5-811C-454CE0404C92}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Hospitalization By Diseases'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Severity_Level:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Disease:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{6559035A-C896-4630-BCF0-F1789D823C50}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Recovery Rate '>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{4F44D9D7-6715-4BA8-A46E-1A07FCA2406A}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Total Cases'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{4F57AD5D-13DB-4B69-B2F5-689934DC3CD5}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Total Deaths'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{1CFB161D-0AC6-4B23-8948-617F0064BBE4}' />
+    </window>
+    <window class='worksheet' hidden='true' name='Vaccination vs Active Cases'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Disease:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Country:nk]</field>
+            <field>[federated.1tfhcr80ip8i2c16z6vmx1rxdtjc].[none:Disease:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{DAFB200F-BBBC-49EF-94BD-92972896B0B0}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='GLOBAL DISEASES TREND AND IMPACT ANALYSIS' width='192'>
+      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
+      AElFTkSuQmCC
+    </thumbnail>
+  </thumbnails>
+</workbook>
